@@ -1,0 +1,8 @@
+// src/data/_events.js
+export const eventsData = [
+  { id: 1, title: 'SIES Tech Fest 2025', description: 'Annual technical festival', date: '2025-10-15', duration: '24 hrs', venue: 'SIES GST, Nerul', type: 'Festival', status: 'Pending', participantsCount: 0, coverImage: 'https://via.placeholder.com/400x200.png?text=Tech+Fest' },
+  { id: 2, title: 'Alumni Networking Dinner', description: 'Meet and greet with fellow alumni.', date: '2025-09-25', duration: '3 hrs', venue: 'The Taj Mahal Palace, Mumbai', type: 'Meetup', status: 'Approved', participantsCount: 85, coverImage: 'https://via.placeholder.com/400x200.png?text=Networking' },
+  { id: 3, title: 'Webinar: Future of AI', description: 'A webinar by industry expert Mr. Aarav Sharma.', date: '2025-09-30', duration: '1.5 hrs', venue: 'Online (Zoom)', type: 'Webinar', status: 'Approved', participantsCount: 250, coverImage: 'https://via.placeholder.com/400x200.png?text=AI+Webinar' },
+  { id: 4, title: 'Startup Pitching Contest', description: 'Pitch your startup idea to investors.', date: '2025-11-05', duration: '6 hrs', venue: 'Auditorium', type: 'Competition', status: 'Rejected', participantsCount: 0, coverImage: 'https://via.placeholder.com/400x200.png?text=Pitch+Contest' },
+  { id: 5, title: 'Annual Convocation 2025', description: 'The annual convocation ceremony.', date: '2025-08-20', duration: '4 hrs', venue: 'Campus Ground', type: 'Ceremony', status: 'Past', participantsCount: 500, coverImage: 'https://via.placeholder.com/400x200.png?text=Convocation' },
+];
